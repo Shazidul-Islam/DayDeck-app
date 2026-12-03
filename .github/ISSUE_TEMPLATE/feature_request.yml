@@ -1,0 +1,21 @@
+name: Idea / feedback
+description: Suggest a feature, or tell me what you like or dislike
+title: "[Idea] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or feedback
+      placeholder: "It would be great if the Focus timer…"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help you?
+  - type: dropdown
+    id: rating
+    attributes:
+      label: How useful is DayDeck for you so far?
+      options: ["⭐⭐⭐⭐⭐ Love it", "⭐⭐⭐⭐ Good", "⭐⭐⭐ OK", "⭐⭐ Meh", "⭐ Not useful yet"]

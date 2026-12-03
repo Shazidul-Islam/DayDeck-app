@@ -1,0 +1,42 @@
+name: Bug report
+description: Something doesn't work or looks wrong
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for testing DayDeck! A few details help me fix it fast.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page?
+      options: [Today, Tasks, Schedule, Workspaces, Focus, Screen time, Cleanup, Apps, Tray / hotkey, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong?
+      placeholder: "I clicked Save task and nothing happened…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag & drop a screenshot here if you can (Win+Shift+S takes one).
+  - type: input
+    id: version
+    attributes:
+      label: DayDeck version
+      description: The zip name you downloaded, e.g. DayDeck-v1.0.0
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11
